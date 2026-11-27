@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us — Palolem Cove Resort, Goa</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="contact-page">
+    <section class="contact-card" aria-labelledby="contact-heading">
+      <p class="eyebrow">South Goa · Palolem</p>
+      <h1 id="contact-heading">Contact Palolem Cove Resort</h1>
+      <p class="lead">
+        Planning a coastal stay, wedding celebration, or airport transfer? Send your preferred date and enquiry below.
+      </p>
+
+      <form class="contact-form" action="#" method="post">
+        <div class="field">
+          <label for="guest-name">Full Name <span aria-hidden="true">*</span></label>
+          <input
+            type="text"
+            id="guest-name"
+            name="name"
+            placeholder="Ananya Naik"
+            autocomplete="name"
+            required
+          />
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="guest-email">Email Address <span aria-hidden="true">*</span></label>
+            <input
+              type="email"
+              id="guest-email"
+              name="email"
+              placeholder="ananya@example.com"
+              autocomplete="email"
+              required
+            />
+            <span class="field-hint">Enter a valid email address (for example, name@domain.com).</span>
+          </div>
+
+          <div class="field">
+            <label for="guest-phone">Phone Number <span aria-hidden="true">*</span></label>
+            <input
+              type="tel"
+              id="guest-phone"
+              name="phone"
+              placeholder="+91 98230 11223"
+              autocomplete="tel"
+              pattern="[\d\s+\-()]{7,20}"
+              required
+            />
+            <span class="field-hint">Include country or STD code if calling from outside Goa.</span>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="preferred-date">Preferred Check-In or Event Date <span aria-hidden="true">*</span></label>
+          <input
+            type="date"
+            id="preferred-date"
+            name="date"
+            required
+          />
+        </div>
+
+        <div class="field">
+          <label for="guest-message">Message <span aria-hidden="true">*</span></label>
+          <textarea
+            id="guest-message"
+            name="message"
+            rows="4"
+            placeholder="Share room count, event details, or arrival preferences..."
+            required
+          ></textarea>
+        </div>
+
+        <button type="submit" class="submit-btn">Send Enquiry</button>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
